@@ -18,7 +18,7 @@ const projects = [
   "category": "design",
   "date": "2026-12-04",
   "title": "Boeing 737 Landing Gear Redesign",
-  "summary": "As a part of our MIE301 Kinematics and Dynamics course, we had to redesign a chosen mechanism based on a complaint given by our professor about the current design. Our group picked the Boeing 737 landing gear and the complaint was that too many doors increased drag. So we simplified the mechanism to require less doors.",
+  "summary": "As a part of our MIE301 Kinematics and Dynamics course, we had to redesign a chosen mechanism based on a complaint given by our professor about the current design. Our group redesigned the Boeing 737 main landing gear by replacing two wheel-well doors and their separate linkage with a single fairing that moves with the shock strut. This eliminated the gap between the doors and cut the mechanism from 12 links to six, targeting drag and simplifying maintenance.",
   "summaryLinks": [
     {
       "text": "professor",
