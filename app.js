@@ -28,7 +28,7 @@ const projects = [
   "mediaFormat": "documents",
   "images": [
     {
-      "driveUrl": "https://drive.google.com/file/d/1W-bsJHFuoZqfe13G-2bT7H8m3n7SNoZU/view",
+      "driveUrl": "https://drive.google.com/file/d/1GKnUKX73tQBGeOWzgNxPdPfdUNDnAgF-/view",
       "alt": "Boeing 737 Landing Gear Redesign final report.",
       "caption": "MIE301 Final Report"
     }
