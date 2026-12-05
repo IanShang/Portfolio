@@ -776,11 +776,6 @@ const projects = [
       "videoUrl": "https://youtube.com/shorts/PSbSJO3dBmw?feature=share",
       "alt": "Drill test of the 16:1 speed reduction gearbox",
       "caption": "Gearbox drill test"
-    },
-    {
-      "src": "images/speed-reduction-gearbox/gearbox.png",
-      "alt": "3D-printed 16:1 speed reduction gearbox.",
-      "caption": "3D-printed gearbox"
     }
   ]
 },
