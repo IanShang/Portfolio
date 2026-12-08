@@ -44,7 +44,7 @@ const projects = [
   "mediaFormat": "documents",
   "images": [
     {
-      "driveUrl": "https://drive.google.com/file/d/1pNd4Ro-G7VIjLQ-vRgpiZXJvsJyIRsYl/view",
+      "driveUrl": "https://drive.google.com/file/d/1qmAxRnoDvlpeTc7dC6U4iL-FgsJzXhyc/view",
       "alt": "MIE315 document for the Amazon Basics Bike Light Redesign.",
       "caption": "MIE315 Bike Light Redesign"
     }
