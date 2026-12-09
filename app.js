@@ -1757,6 +1757,22 @@ document.querySelector("#explore-education").addEventListener("click", (event) =
   scrollToSectionHeading(document.querySelector("#education-heading"));
 });
 window.addEventListener("popstate", render);
+window.addEventListener("keydown", (event) => {
+  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+  if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || imageViewer.open) return;
+  if (event.target.isContentEditable || event.target.closest?.("input, textarea, select, video, audio")) return;
+
+  const links = [...navRoot.querySelectorAll(".nav-link")];
+  const currentIndex = links.findIndex((link) => link.getAttribute("aria-current") === "page");
+  if (currentIndex === -1) return;
+
+  event.preventDefault();
+  const direction = event.key === "ArrowRight" ? 1 : -1;
+  const nextIndex = (currentIndex + direction + links.length) % links.length;
+  const restoreFocus = navRoot.contains(document.activeElement);
+  links[nextIndex].click();
+  if (restoreFocus) navRoot.querySelector('[aria-current="page"]').focus({ preventScroll: true });
+});
 const emailCopyStatus = document.querySelector(".email-copy-status");
 let emailCopyTimer;
 document.querySelector(".footer-contact").addEventListener("click", async (event) => {
