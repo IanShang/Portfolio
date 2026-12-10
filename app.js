@@ -1735,7 +1735,29 @@ function render() {
   }
 }
 
-document.querySelector("#current-year").textContent = new Date().getFullYear();
+async function updateFooterDate() {
+  const lastUpdated = document.querySelector("#last-updated");
+  try {
+    const response = await fetch("https://api.github.com/repos/IanShang/Portfolio/commits/main");
+    if (!response.ok) return;
+    const { commit } = await response.json();
+    const date = new Date(commit?.committer?.date);
+    if (!Number.isFinite(date.getTime())) return;
+
+    const parts = (month) => Object.fromEntries(
+      new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/Toronto", year: "numeric", month, day: "2-digit",
+      }).formatToParts(date).map(({ type, value }) => [type, value]),
+    );
+    const { year, month, day } = parts("long");
+    lastUpdated.textContent = `${year} ${month} ${day}`;
+    lastUpdated.dateTime = `${year}-${parts("2-digit").month}-${day}`;
+  } catch {
+    // Keep the date in the footer if GitHub is unavailable.
+  }
+}
+
+updateFooterDate();
 document.querySelector(".brand").addEventListener("click", (event) => {
   event.preventDefault();
   history.pushState(null, "", window.location.pathname + window.location.search);
