@@ -1284,6 +1284,7 @@ const feedRoot = document.querySelector("#project-feed");
 const heading = document.querySelector("#feed-heading");
 const description = document.querySelector("#feed-description");
 const introDescription = document.querySelector(".intro-description");
+document.querySelector(".intro-visual").addEventListener("contextmenu", (event) => event.preventDefault());
 const defaultIntroDescription = introDescription.textContent;
 const activeSlides = new Map();
 const imageViewer = document.createElement("dialog");

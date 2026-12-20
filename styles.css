@@ -137,8 +137,6 @@ main { overflow: hidden; }
 .intro-copy { position: relative; z-index: 1; padding-bottom: 6px; }
 
 .eyebrow,
-.drawing-label,
-.drawing-coordinates,
 .intro-index,
 .footer-label,
 .footer-meta,
@@ -196,26 +194,11 @@ h1 span { color: var(--accent-soft); }
 .text-link span { color: var(--accent); font-size: 1.1rem; transition: transform 160ms ease; }
 .text-link:hover span { transform: translateY(3px); }
 
-.intro-visual { position: relative; padding: 22px 0 8px; }
-
-.drawing-frame {
-  position: relative;
-  padding: 15px 19px 12px;
-  border: 1px solid #35555b;
-  background:
-    linear-gradient(rgb(85 133 137 / 6%) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(85 133 137 / 6%) 1px, transparent 1px),
-    #10242a;
-  background-size: 23px 23px;
-  box-shadow: 20px 23px 0 -17px var(--accent);
+.intro-visual {
+  aspect-ratio: 2 / 1;
+  background: #030c42 url("images/shared/fantasia.webp") center / contain no-repeat;
+  user-select: none;
 }
-
-.drawing-label { padding-bottom: 7px; border-bottom: 1px solid rgb(77 117 122 / 36%); color: var(--quiet); }
-.drawing-frame svg { display: block; width: 100%; max-height: 290px; color: #86aaa7; }
-.drawing-coordinates { display: flex; justify-content: space-between; gap: 10px; padding-top: 7px; border-top: 1px solid rgb(77 117 122 / 36%); color: var(--quiet); font-size: .56rem; }
-.visual-cross { position: absolute; color: var(--accent); font-family: var(--mono); font-size: 1.2rem; }
-.cross-one { top: -1px; left: -13px; }
-.cross-two { right: -12px; bottom: 1px; }
 
 .intro-index {
   position: absolute;
@@ -440,7 +423,6 @@ h2 {
   .intro { width: min(100% - 12vw, 560px); min-height: auto; grid-template-columns: 1fr; gap: 36px; padding: calc(44px * 2 / 3) 0 74px; }
   .intro-copy { padding: 0; }
   h1 { font-size: clamp(3.5rem, 13vw, 5.7rem); }
-  .intro-visual { width: min(100%, 470px); justify-self: center; }
   .intro-index { bottom: 20px; }
   .work-section { width: min(100% - 12vw, 560px); padding: 59px 0 76px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 24px; }
@@ -462,8 +444,6 @@ h2 {
   .brand-copy strong { font-size: 1.3rem; }
   .brand-copy small { font-size: .52rem; }
   .eyebrow { font-size: .58rem; }
-  .drawing-frame { padding: 12px; }
-  .drawing-coordinates { font-size: .49rem; }
   .about-index { display: none; }
 }
 
